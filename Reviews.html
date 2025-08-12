@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retail Camping Company</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation bar -->
+    <header class="navbar-header">
+      <nav class="navbar">
+        <div class="logo-container">
+          <img
+            src="images/camp-logo-19.png"
+            alt="Camping Logo"
+            class="camping-logo" />
+        </div>
+        <ul class="navbar-list">
+          <li><a href="HomePage.html">Home Page</a></li>
+          <li><a href="CampingEquipment.html">Camping Equipment</a></li>
+          <li><a href="Furniture.html">Furniture</a></li>
+          <li class="active"><a href="Reviews.html">Reviews</a></li>
+          <li><a href="Basket.html">Basket</a></li>
+          <li><a href="OffersAndPackages.html">Offers and Packages</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Contact section -->
+    <div class="form-grid">
+      <div class="contact-message">
+        <img src="images/contact-1.jpg" alt="" />
+      </div>
+      <div class="contact-form">
+        <h2>Contact us</h2>
+        <form
+          action="mailto:name@example.com?subject=Product%Feedback"
+          method="POST"
+          enctype="text/plain">
+          <label for="fname">First name:</label><br />
+          <input
+            type="text"
+            id="fname"
+            name="fname"
+            value=""
+            required
+            autofocus /><br />
+          <label for="lname">Last name:</label><br />
+          <input type="text" id="lname" name="lname" value="" required /><br />
+          <label for="message">Message:</label><br />
+          <textarea
+            name="message"
+            id="message"
+            cols="30"
+            rows="4"
+            required></textarea
+          ><br />
+          <input type="submit" value="Submit" class="form-buttons" />
+          <input type="reset" value="Clear" class="form-buttons" />
+        </form>
+      </div>
+    </div>
+    <!-- Reviews -->
+    <h2 class="review-heading">Customer reviews</h2>
+    <div class="review-section">
+      <div class="review-card">
+        <img src="images/profile-1.jpg" alt="" class="review-img" />
+        <div class="customer-rating">
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+        </div>
+        <h3>Emily Smith</h3>
+        <p>
+          The hiking shoes offer exceptional comfort and durability on rugged
+          trails.
+        </p>
+      </div>
+      <div class="review-card">
+        <img src="images/profile-2.jpg" alt="" class="review-img" />
+        <div class="customer-rating">
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+        </div>
+        <h3>Olivia Johnson</h3>
+        <p>
+          The sleeping bag was cozy and warm throughout the chilly night.
+        </p>
+      </div>
+      <div class="review-card">
+        <img src="images/profile-3.jpg" alt="" class="review-img" />
+        <div class="customer-rating">
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+          <span class="star">&#9733;</span>
+        </div>
+        <h3>Benjamin Turner</h3>
+        <p>
+          The family tent provided spacious comfort and easy setup.
+        </p>
+      </div>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy;2023 All rights reserved;</p>
+      <p>Follow us on:</p>
+      <ul class="footer-list">
+        <li>
+          <a href="https://www.facebook.com/" target="_blank"
+            ><img src="images/facebook.png" alt="Facebook Icon"
+          /></a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/" target="_blank"
+            ><img src="images/instagram.png" alt="Instagram Icon"
+          /></a>
+        </li>
+        <li>
+          <a href="https://twitter.com/" target="_blank"
+            ><img src="images/twitter.png" alt="Twitter Icon"
+          /></a>
+        </li>
+        <li>
+          <a href="https://tiktok.com/" target="_blank"
+            ><img src="images/tiktok.png" alt="Tiktok Icon"
+          /></a>
+        </li>
+      </ul>
+    </footer>
+  </body>
+</html>
